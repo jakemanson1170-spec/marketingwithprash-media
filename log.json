@@ -43,7 +43,12 @@
    "format": "services",
    "topic": "what you get when you hire me",
    "video": "videos/2026-12-07_services_what-you-get.mp4",
-   "metricool_ids": []
+   "metricool_ids": [
+    457200043,
+    457200054,
+    457200061,
+    457200072
+   ]
   }
  ]
 }
