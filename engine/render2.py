@@ -6,7 +6,10 @@ from render import (W, H, FPS, ANTON, POP_B, POP_M, POP_R, LORA, LORA_I, clamp, 
                     back_out, text_sprite, paste, vgrad, radial, blob, ring, chip, bottle, bottle_glow, drop_sprite,
                     sparkle, particles, rays, flash, pop, envelope)
 
-import niche as N
+try:
+    import niche as N
+except ImportError:
+    import niche_skincare as N
 WORK = os.environ.get("WORK", "/home/claude/work")
 AUD = WORK + "/audio/"
 import json as _json
