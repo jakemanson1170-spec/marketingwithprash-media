@@ -55,7 +55,12 @@
    "format": "services",
    "topic": "my 4-step process",
    "video": "videos/2026-12-08_services_my-4-step-process.mp4",
-   "metricool_ids": []
+   "metricool_ids": [
+    458837726,
+    458837734,
+    458837742,
+    458837750
+   ]
   }
  ]
 }
