@@ -61,6 +61,14 @@
     458837742,
     458837750
    ]
+  },
+  {
+   "slot": "2026-12-09T04:45+05:45",
+   "format": "education",
+   "topic": "the 3-second hook",
+   "niche_example": "cafe",
+   "video": "videos/2026-12-09_education_3-second-hook.mp4",
+   "metricool_ids": []
   }
  ]
 }

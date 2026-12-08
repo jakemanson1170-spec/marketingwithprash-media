@@ -1,6 +1,6 @@
 # Marketing 101 topics (use top to bottom, skip used ones in log.json). Tie each one to a concrete niche example (café, gym, salon, SaaS, real estate, e-commerce…).
 1. The content funnel: reach, trust, sell (DONE 2026-12-08)
-2. The 3-second hook: why people scroll past your Reels
+2. The 3-second hook: why people scroll past your Reels (DONE 2026-12-09)
 3. Hook → hold → convert: anatomy of a video that sells
 4. Content pillars: the 4 types of posts every brand needs
 5. Why posting consistently beats going viral once
