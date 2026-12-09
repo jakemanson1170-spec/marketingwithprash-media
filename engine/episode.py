@@ -1,20 +1,21 @@
-# Format: education (Marketing 101). Topic: hook, hold, convert. Niche example: gym.
-FORMAT = "education"
-TOPIC = "hook, hold, convert"
+# Format: services (behind the scenes). Topic: a day in the life of a social media manager.
+FORMAT = "services"
+TOPIC = "a day in the life of a social media manager"
 BEATS = [
- {"line": "Every video that sells has three parts. Hook, hold, convert. Let me break it down.",
-  "visual": {"type": "title", "tag": "MARKETING 101", "lines": ["Hook, hold,", "convert"], "sub": "Anatomy of a selling video"}},
- {"line": "The hook stops the scroll. The hold keeps them watching. The convert tells them exactly what to do next.",
-  "gesture": "open",
-  "visual": {"type": "funnel", "title": "3 parts of every video", "stages": [("Hook", "Stops the scroll, 0-3 sec"), ("Hold", "Keeps them watching"), ("Convert", "One clear next step")]}},
- {"line": "Take a gym. Hook: open mid-lift, with big text: why your first month feels so hard.",
+ {"line": "What does a social media manager actually do all day? Here's a real day, behind the scenes.",
+  "visual": {"type": "title", "tag": "BEHIND THE SCENES", "lines": ["A day in", "my life"], "sub": "Social media manager"}},
+ {"line": "Morning starts with the numbers. Reach, watch time, saves and D Ms from yesterday's posts.",
+  "visual": {"type": "checklist", "title": "Morning: check data", "items": ["Reach & views", "Watch time", "Saves & shares", "New DMs & comments"]}},
+ {"line": "Then replies. Every comment and D M gets an answer, that's where followers become customers.",
   "gesture": "point",
-  "visual": {"type": "steps", "title": "A gym video: the hook", "items": [("Open mid-lift", "Motion in the first frame"), ("Text: first month hard?", "Names the viewer's problem")]}},
- {"line": "Hold: quick cuts, captions on, and promise the answer early, so they stay to the end.",
+  "visual": {"type": "steps", "title": "Late morning: reply", "items": [("Reply to comments", "Start real conversations"), ("Answer every DM", "Questions become bookings"), ("Thank new followers", "Build a community")]}},
+ {"line": "Afternoon is creating. For a salon, I film a transformation, cut it tight, add a hook, captions and sound.",
   "gesture": "open",
-  "visual": {"type": "checklist", "title": "The hold", "items": [("Cut every 2-3 seconds", "No dead air"), ("Captions on", "Many watch on mute"), ("Promise the payoff", "Then deliver it")]}},
- {"line": "Convert: one action only. Book a free trial class. Not five links. One.",
-  "visual": {"type": "compare", "title": "Weak vs strong ending", "left": ("WEAK", ["Follow, like, shop", "Five links in bio", "No ending at all"]), "right": ("STRONG", ["One clear action", "Book a free trial", "Said and on screen"])}},
- {"line": "Want videos built like this for your brand? Check my profile, D M me, or email me, it's in the bio. Budget? We'll talk!",
+  "visual": {"type": "grid", "title": "Afternoon: create", "items": [("play", "Film the clip", "Salon transformation"), ("cut", "Tight edit", "No wasted seconds"), ("pen", "Hook on screen", "First second counts"), ("check", "Captions", "For muted viewers"), ("bolt", "Sound & music", "Matches the pace"), ("star", "On-brand look", "Your colours & fonts")]}},
+ {"line": "Evening, I schedule tomorrow for when your audience is online, and plan the week ahead.",
+  "visual": {"type": "calendar", "title": "Evening: plan & schedule", "labels": ["Reel", "Tip", "BTS", "Review", "Reel", "Trend", "Offer"], "sub": "Sample week: a salon"}},
+ {"line": "Then it goes live, on time, every day.",
+  "visual": {"type": "phone", "title": "Posted on schedule"}},
+ {"line": "Want this working for your brand? Check my profile, D M or email me, it's in the bio. Budget? We'll talk!",
   "visual": {"type": "cta"}},
 ]
