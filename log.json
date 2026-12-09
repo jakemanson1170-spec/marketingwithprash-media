@@ -74,6 +74,14 @@
     459919556,
     459919576
    ]
+  },
+  {
+   "slot": "2026-12-09T12:45+05:45",
+   "format": "ad",
+   "niche": "coffee roaster",
+   "brand": "Driftbean",
+   "video": "videos/2026-12-09_coffee_driftbean.mp4",
+   "metricool_ids": []
   }
  ]
 }
