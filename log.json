@@ -81,7 +81,12 @@
    "niche": "coffee roaster",
    "brand": "Driftbean",
    "video": "videos/2026-12-09_coffee_driftbean.mp4",
-   "metricool_ids": []
+   "metricool_ids": [
+    460318608,
+    460318616,
+    460318629,
+    460318638
+   ]
   }
  ]
 }
