@@ -1,118 +1,126 @@
 {
- "posts": [
-  {
-   "slot": "2026-12-07T20:45+05:45",
-   "niche": "streetwear",
-   "brand": "Northline",
-   "video": "videos/2026-12-07_streetwear_northline.mp4",
-   "metricool_ids": [
-    457060635,
-    457060793,
-    457060803,
-    457060813
-   ],
-   "format": "ad"
-  },
-  {
-   "slot": "2026-12-08T20:45+05:45",
-   "niche": "skincare",
-   "brand": "Glowvea",
-   "video": "(uploaded manually)",
-   "metricool_ids": [
-    457044466,
-    457044499,
-    457044537,
-    457044566
-   ],
-   "format": "ad"
-  },
-  {
-   "slot": "2026-12-08T04:45+05:45",
-   "format": "education",
-   "topic": "the content funnel",
-   "video": "videos/2026-12-08_education_content-funnel.mp4",
-   "metricool_ids": [
-    457066749,
-    457066760,
-    457066779,
-    457066782
-   ]
-  },
-  {
-   "slot": "2026-12-07T12:45+05:45",
-   "format": "services",
-   "topic": "what you get when you hire me",
-   "video": "videos/2026-12-07_services_what-you-get.mp4",
-   "metricool_ids": [
-    457200043,
-    457200054,
-    457200061,
-    457200072
-   ]
-  },
-  {
-   "slot": "2026-12-08T12:45+05:45",
-   "format": "services",
-   "topic": "my 4-step process",
-   "video": "videos/2026-12-08_services_my-4-step-process.mp4",
-   "metricool_ids": [
-    458837726,
-    458837734,
-    458837742,
-    458837750
-   ]
-  },
-  {
-   "slot": "2026-12-09T04:45+05:45",
-   "format": "education",
-   "topic": "the 3-second hook",
-   "niche_example": "cafe",
-   "video": "videos/2026-12-09_education_3-second-hook.mp4",
-   "metricool_ids": [
-    459919521,
-    459919540,
-    459919556,
-    459919576
-   ]
-  },
-  {
-   "slot": "2026-12-09T12:45+05:45",
-   "format": "ad",
-   "niche": "coffee roaster",
-   "brand": "Driftbean",
-   "video": "videos/2026-12-09_coffee_driftbean.mp4",
-   "metricool_ids": [
-    460318608,
-    460318616,
-    460318629,
-    460318638
-   ]
-  },
-  {
-   "slot": "2026-12-09T20:45+05:45",
-   "format": "education",
-   "topic": "hook, hold, convert",
-   "niche_example": "gym",
-   "video": "videos/2026-12-09_education_hook-hold-convert.mp4",
-   "metricool_ids": [
-    460790832,
-    460790855,
-    460790880,
-    460790892
-   ]
-  },
-  {
-   "slot": "2026-12-10T04:45+05:45",
-   "format": "services",
-   "topic": "a day in the life of a social media manager",
-   "niche_example": "salon",
-   "video": "videos/2026-12-10_services_day-in-the-life.mp4",
-   "metricool_ids": [
-    461475854,
-    461475879,
-    461475896,
-    461475914
-   ]
-  }
- ]
+  "posts": [
+    {
+      "slot": "2026-12-07T20:45+05:45",
+      "niche": "streetwear",
+      "brand": "Northline",
+      "video": "videos/2026-12-07_streetwear_northline.mp4",
+      "metricool_ids": [
+        457060635,
+        457060793,
+        457060803,
+        457060813
+      ],
+      "format": "ad"
+    },
+    {
+      "slot": "2026-12-08T20:45+05:45",
+      "niche": "skincare",
+      "brand": "Glowvea",
+      "video": "(uploaded manually)",
+      "metricool_ids": [
+        457044466,
+        457044499,
+        457044537,
+        457044566
+      ],
+      "format": "ad"
+    },
+    {
+      "slot": "2026-12-08T04:45+05:45",
+      "format": "education",
+      "topic": "the content funnel",
+      "video": "videos/2026-12-08_education_content-funnel.mp4",
+      "metricool_ids": [
+        457066749,
+        457066760,
+        457066779,
+        457066782
+      ]
+    },
+    {
+      "slot": "2026-12-07T12:45+05:45",
+      "format": "services",
+      "topic": "what you get when you hire me",
+      "video": "videos/2026-12-07_services_what-you-get.mp4",
+      "metricool_ids": [
+        457200043,
+        457200054,
+        457200061,
+        457200072
+      ]
+    },
+    {
+      "slot": "2026-12-08T12:45+05:45",
+      "format": "services",
+      "topic": "my 4-step process",
+      "video": "videos/2026-12-08_services_my-4-step-process.mp4",
+      "metricool_ids": [
+        458837726,
+        458837734,
+        458837742,
+        458837750
+      ]
+    },
+    {
+      "slot": "2026-12-09T04:45+05:45",
+      "format": "education",
+      "topic": "the 3-second hook",
+      "niche_example": "cafe",
+      "video": "videos/2026-12-09_education_3-second-hook.mp4",
+      "metricool_ids": [
+        459919521,
+        459919540,
+        459919556,
+        459919576
+      ]
+    },
+    {
+      "slot": "2026-12-09T12:45+05:45",
+      "format": "ad",
+      "niche": "coffee roaster",
+      "brand": "Driftbean",
+      "video": "videos/2026-12-09_coffee_driftbean.mp4",
+      "metricool_ids": [
+        460318608,
+        460318616,
+        460318629,
+        460318638
+      ]
+    },
+    {
+      "slot": "2026-12-09T20:45+05:45",
+      "format": "education",
+      "topic": "hook, hold, convert",
+      "niche_example": "gym",
+      "video": "videos/2026-12-09_education_hook-hold-convert.mp4",
+      "metricool_ids": [
+        460790832,
+        460790855,
+        460790880,
+        460790892
+      ]
+    },
+    {
+      "slot": "2026-12-10T04:45+05:45",
+      "format": "services",
+      "topic": "a day in the life of a social media manager",
+      "niche_example": "salon",
+      "video": "videos/2026-12-10_services_day-in-the-life.mp4",
+      "metricool_ids": [
+        461475854,
+        461475879,
+        461475896,
+        461475914
+      ]
+    },
+    {
+      "slot": "2026-12-10T12:45+05:45",
+      "format": "ad",
+      "niche": "gym / fitness studio",
+      "brand": "Forgelane",
+      "video": "videos/2026-12-10_gym_forgelane.mp4",
+      "metricool_ids": []
+    }
+  ]
 }
