@@ -1,20 +1,21 @@
-# Format: education (Marketing 101). Topic: content pillars. Niche example: real estate.
-FORMAT = "education"
-TOPIC = "content pillars"
+# Format: services (process). Topic: how I turn one product photo into a week of content.
+FORMAT = "services"
+TOPIC = "how I turn one product photo into a week of content"
 BEATS = [
- {"line": "Never know what to post? Use four content pillars. Here's the system I use.",
-  "visual": {"type": "title", "tag": "MARKETING 101", "lines": ["4 content", "pillars"], "sub": "Never run out of ideas"}},
- {"line": "Pick four themes you post about again and again. Educate, entertain, build trust, and sell.",
-  "gesture": "open",
-  "visual": {"type": "checklist", "title": "The 4 content pillars", "items": [("Educate", "Teach what you know"), ("Entertain", "Trends, stories, humour"), ("Trust", "Reviews, behind the scenes"), ("Sell", "Offers with a clear ask")]}},
- {"line": "Take a real estate agent. Educate: five costs first-time buyers forget. Entertain: a home tour where viewers guess the price.",
+ {"line": "Got one good product photo? Here's how I turn it into a full week of content.",
+  "visual": {"type": "title", "tag": "MY PROCESS", "lines": ["1 photo,", "7 posts"], "sub": "One product, a full week"}},
+ {"line": "Say it's a handmade candle shop. First I cut the photo up: close crops, the label, the texture, the lit flame.",
   "gesture": "point",
-  "visual": {"type": "steps", "title": "Real estate example", "items": [("Educate: buyer tips", "5 costs buyers forget"), ("Entertain: home tour", "Hook: guess the price")]}},
- {"line": "Trust: real client reviews and a day on the job. Sell: a new listing with one clear ask, book a viewing.",
-  "visual": {"type": "steps", "title": "Then trust and sell", "items": [("Trust: client reviews", "Real ones, with permission"), ("Sell: new listing", "One ask: book a viewing")]}},
- {"line": "Rotate them through the week, so your feed never feels like one long ad.",
+  "visual": {"type": "checklist", "title": "Step 1: break it down", "items": ["Tight close-up crops", "Label & packaging", "Texture & detail", "Product in use"]}},
+ {"line": "Then each angle becomes a different post: a slow zoom Reel, a benefit carousel, a gift idea, a customer question, and an offer.",
   "gesture": "open",
-  "visual": {"type": "calendar", "title": "A balanced week", "labels": ["Teach", "Fun", "Trust", "Teach", "Sell", "Fun", "Trust"], "sub": "Sample week: an agent"}},
- {"line": "Want content pillars built for your brand? Check my profile, D M me, or email me, it's in the bio. Budget? We'll talk!",
+  "visual": {"type": "grid", "title": "Step 2: one angle each", "items": [("play", "Slow zoom Reel", "Motion from a still"), ("star", "Benefit carousel", "Why it's different"), ("heart", "Gift idea", "Who it's perfect for"), ("pen", "Customer FAQ", "Answer a real question"), ("leaf", "Ingredients", "What it's made of"), ("fire", "Offer post", "One clear CTA")]}},
+ {"line": "I write a new hook and caption for each one, so it never feels like the same post twice.",
+  "visual": {"type": "steps", "title": "Step 3: new words", "items": [("Fresh hook", "Stops the scroll"), ("Fresh caption", "New reason to care"), ("Right hashtags", "Reach the right buyers")]}},
+ {"line": "Then I spread them across the week, so your page stays active every single day.",
+  "visual": {"type": "calendar", "title": "Step 4: schedule it", "labels": ["Reel", "Detail", "Gift", "FAQ", "Carousel", "Story", "Offer"], "sub": "Sample week: candle shop"}},
+ {"line": "And it all goes live, on time.",
+  "visual": {"type": "phone", "title": "A full week, posted"}},
+ {"line": "Want a week of content from what you already have? Check my profile, D M or email me, it's in the bio. Budget? We'll talk!",
   "visual": {"type": "cta"}},
 ]
