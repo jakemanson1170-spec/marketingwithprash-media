@@ -120,7 +120,12 @@
       "niche": "gym / fitness studio",
       "brand": "Forgelane",
       "video": "videos/2026-12-10_gym_forgelane.mp4",
-      "metricool_ids": []
+      "metricool_ids": [
+        461875790,
+        461875799,
+        461875811,
+        461875818
+      ]
     }
   ]
 }
