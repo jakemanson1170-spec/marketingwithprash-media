@@ -132,7 +132,13 @@
    "format": "education",
    "topic": "content pillars",
    "niche_example": "real estate",
-   "video": "videos/2026-12-10_education_content-pillars.mp4"
+   "video": "videos/2026-12-10_education_content-pillars.mp4",
+   "metricool_ids": [
+    462359559,
+    462359581,
+    462359609,
+    462359623
+   ]
   }
  ]
 }
