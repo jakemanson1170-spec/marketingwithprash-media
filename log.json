@@ -171,7 +171,13 @@
       "topic": "why posting consistently beats going viral once",
       "niche_example": "restaurant",
       "slot": "2026-12-11T20:45+05:45",
-      "video": "videos/2026-12-11_education_consistency-beats-viral.mp4"
+      "video": "videos/2026-12-11_education_consistency-beats-viral.mp4",
+      "metricool_ids": [
+        463884502,
+        463884519,
+        463884531,
+        463884553
+      ]
     }
   ]
 }
