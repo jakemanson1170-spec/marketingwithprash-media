@@ -1,20 +1,19 @@
-# Format: education (Marketing 101). Topic: why posting consistently beats going viral once. Niche example: restaurant.
-FORMAT = "education"
-TOPIC = "why posting consistently beats going viral once"
+# Format: services (behind the scenes). Topic: editing a Reel from raw clip to posted.
+FORMAT = "services"
+TOPIC = "behind the scenes: editing a Reel from raw clip to posted"
 BEATS = [
- {"line": "One viral video won't grow your business. Consistency will. Here's why.",
-  "visual": {"type": "title", "tag": "MARKETING 101", "lines": ["Viral once", "or show up?"], "sub": "Why consistency wins"}},
- {"line": "Viral is a spike, then silence. Posting every week keeps you in front of the same people, until they're ready to buy.",
-  "gesture": "open",
-  "visual": {"type": "compare", "title": "Viral once vs consistent", "left": ("VIRAL", ["Big spike of views", "Then silence", "Hard to repeat"]), "right": ("WEEKLY", ["Shows up often", "Builds trust", "Grows over time"])}},
- {"line": "Take a restaurant. Monday, the dish of the week. Wednesday, the kitchen at prep time. Friday, a real guest review.",
+ {"line": "Ever wonder how a shaky phone clip becomes a Reel that stops the scroll? Here's my edit, step by step.",
+  "visual": {"type": "title", "tag": "BEHIND THE SCENES", "lines": ["Raw clip", "to Reel"], "sub": "How I edit, step by step"}},
+ {"line": "Say a hair salon sends me two minutes of raw footage. First, I cut every pause and move the best moment, the reveal, to the first second.",
   "gesture": "point",
-  "visual": {"type": "steps", "title": "Restaurant example", "items": [("Mon: dish of the week", "Close-up, sizzling Reel"), ("Wed: behind the scenes", "The kitchen at prep time"), ("Fri: guest review", "Real one + book a table")]}},
- {"line": "Same rhythm every week, so the platform learns who your audience is, and locals start to recognise you.",
+  "visual": {"type": "steps", "title": "Step 1: the cut", "items": [("Remove dead air", "No pauses, no filler"), ("Best moment first", "The reveal = the hook"), ("Fast jump cuts", "Keep the pace up")]}},
+ {"line": "Next, the polish: colour correction, captions on every word, clean text on screen, and music sitting under the voice.",
   "gesture": "open",
-  "visual": {"type": "calendar", "title": "A steady week", "labels": ["Dish", "Story", "BTS", "Tip", "Review", "Reel", "Rest"], "sub": "Sample week: a restaurant"}},
- {"line": "The trick? A plan you can actually keep. Batch film, schedule ahead, review the numbers monthly.",
-  "visual": {"type": "checklist", "title": "Make it sustainable", "items": ["Batch film once a week", "Schedule posts ahead", "Reuse your best ideas", "Review numbers monthly"]}},
- {"line": "Want a posting plan you can stick to? Check my profile, D M me, or email me, it's in the bio. Budget? We'll talk!",
+  "visual": {"type": "grid", "title": "Step 2: the polish", "items": [("drop", "Colour correction", "True, warm skin tones"), ("pen", "Captions", "For muted viewers"), ("star", "On-screen text", "Brand fonts & colours"), ("play", "Music & sound", "Under the voice"), ("bolt", "Motion", "Zooms that guide eyes"), ("check", "Vertical 9:16", "Safe zones respected")]}},
+ {"line": "Before it goes out, I check the hook, the caption, the cover frame, and one clear call to action.",
+  "visual": {"type": "checklist", "title": "Step 3: final check", "items": ["Hook in second one", "Cover frame chosen", "Caption + keywords", "One clear call to action"]}},
+ {"line": "Then it's scheduled for when your audience is actually online.",
+  "visual": {"type": "phone", "title": "Raw clip, now posted"}},
+ {"line": "Want your clips edited like this? Check my profile, D M or email me, it's in the bio. Budget? We'll talk!",
   "visual": {"type": "cta"}},
 ]

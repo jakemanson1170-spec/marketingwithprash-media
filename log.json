@@ -178,6 +178,14 @@
         463884531,
         463884553
       ]
+    },
+    {
+      "slot": "2026-12-12T04:45+05:45",
+      "format": "services",
+      "topic": "behind the scenes: editing a Reel from raw clip to posted",
+      "niche_example": "hair salon",
+      "video": "videos/2026-12-12_services_editing-a-reel-behind-the-scenes.mp4",
+      "metricool_ids": []
     }
   ]
 }
