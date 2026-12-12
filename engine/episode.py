@@ -1,19 +1,20 @@
-# Format: services (behind the scenes). Topic: editing a Reel from raw clip to posted.
-FORMAT = "services"
-TOPIC = "behind the scenes: editing a Reel from raw clip to posted"
+# Format: education (Marketing 101). Topic: TikTok & Instagram SEO. Niche example: dental clinic.
+FORMAT = "education"
+TOPIC = "TikTok & Instagram SEO: keywords in captions, on-screen text, voice"
 BEATS = [
- {"line": "Ever wonder how a shaky phone clip becomes a Reel that stops the scroll? Here's my edit, step by step.",
-  "visual": {"type": "title", "tag": "BEHIND THE SCENES", "lines": ["Raw clip", "to Reel"], "sub": "How I edit, step by step"}},
- {"line": "Say a hair salon sends me two minutes of raw footage. First, I cut every pause and move the best moment, the reveal, to the first second.",
-  "gesture": "point",
-  "visual": {"type": "steps", "title": "Step 1: the cut", "items": [("Remove dead air", "No pauses, no filler"), ("Best moment first", "The reveal = the hook"), ("Fast jump cuts", "Keep the pace up")]}},
- {"line": "Next, the polish: colour correction, captions on every word, clean text on screen, and music sitting under the voice.",
+ {"line": "People search TikTok and Instagram like Google. Here's how to actually show up.",
+  "visual": {"type": "title", "tag": "MARKETING 101", "lines": ["Social", "media SEO"], "sub": "Get found in search"}},
+ {"line": "The apps read your caption, your on-screen text, and what you say out loud. Use the same keyword in all three.",
   "gesture": "open",
-  "visual": {"type": "grid", "title": "Step 2: the polish", "items": [("drop", "Colour correction", "True, warm skin tones"), ("pen", "Captions", "For muted viewers"), ("star", "On-screen text", "Brand fonts & colours"), ("play", "Music & sound", "Under the voice"), ("bolt", "Motion", "Zooms that guide eyes"), ("check", "Vertical 9:16", "Safe zones respected")]}},
- {"line": "Before it goes out, I check the hook, the caption, the cover frame, and one clear call to action.",
-  "visual": {"type": "checklist", "title": "Step 3: final check", "items": ["Hook in second one", "Cover frame chosen", "Caption + keywords", "One clear call to action"]}},
- {"line": "Then it's scheduled for when your audience is actually online.",
-  "visual": {"type": "phone", "title": "Raw clip, now posted"}},
- {"line": "Want your clips edited like this? Check my profile, D M or email me, it's in the bio. Budget? We'll talk!",
+  "visual": {"type": "steps", "title": "Where search looks", "items": [("Caption", "Keyword in the first line"), ("On-screen text", "Title in the first second"), ("Your voice", "Say the keyword out loud")]}},
+ {"line": "Say you run a dental clinic. A caption like Smile Saturday matches nothing. Teeth whitening in Austin matches real searches.",
+  "gesture": "point",
+  "visual": {"type": "compare", "title": "Dental clinic example", "left": ("VAGUE", ["Smile Saturday!", "#smile #happy", "Nothing spoken"]), "right": ("SEARCHABLE", ["Teeth whitening", "Service + city", "Said out loud"])}},
+ {"line": "To find keywords, type your service into the search bar. The suggestions are what people actually look for.",
+  "visual": {"type": "checklist", "title": "Find your keywords", "items": [("Type your service", "In TikTok or IG search"), ("Read the suggestions", "Real phrases people use"), ("Pick one per video", "Match it to the topic")]}},
+ {"line": "One main keyword per video, a few relevant hashtags, and write for humans, not robots.",
+  "gesture": "open",
+  "visual": {"type": "checklist", "title": "Keep it natural", "items": ["One main keyword", "3 to 5 relevant hashtags", "Captions always on", "Write for people first"]}},
+ {"line": "Want posts your customers can find? Check my profile, D M me, or email me, it's in the bio. Budget? We'll talk!",
   "visual": {"type": "cta"}},
 ]
