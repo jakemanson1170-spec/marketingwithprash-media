@@ -223,7 +223,13 @@
    "format": "services",
    "topic": "my pre-post quality checklist",
    "niche_example": "bakery",
-   "video": "videos/2026-12-13_services_pre-post-checklist.mp4"
+   "video": "videos/2026-12-13_services_pre-post-checklist.mp4",
+   "metricool_ids": [
+    465591615,
+    465591623,
+    465591632,
+    465591642
+   ]
   }
  ]
 }
