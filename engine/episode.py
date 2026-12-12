@@ -1,20 +1,21 @@
-# Format: education (Marketing 101). Topic: TikTok & Instagram SEO. Niche example: dental clinic.
-FORMAT = "education"
-TOPIC = "TikTok & Instagram SEO: keywords in captions, on-screen text, voice"
+# Format: services (behind the scenes). Topic: my pre-post quality checklist.
+FORMAT = "services"
+TOPIC = "my pre-post quality checklist"
 BEATS = [
- {"line": "People search TikTok and Instagram like Google. Here's how to actually show up.",
-  "visual": {"type": "title", "tag": "MARKETING 101", "lines": ["Social", "media SEO"], "sub": "Get found in search"}},
- {"line": "The apps read your caption, your on-screen text, and what you say out loud. Use the same keyword in all three.",
+ {"line": "Before any video goes live on your page, it passes my pre-post checklist. Here's what I check.",
+  "visual": {"type": "title", "tag": "BEHIND THE SCENES", "lines": ["My pre-post", "checklist"], "sub": "Every video, every time"}},
+ {"line": "First, the opening. Is there a hook in the first second, on screen and spoken out loud?",
+  "visual": {"type": "checklist", "title": "Check 1: the hook", "items": ["Hook in the first second", "Big text on screen", "Said out loud too"]}},
+ {"line": "Then the edit. No dead air, captions on every word, clean sound, safe framing, and your brand colours.",
   "gesture": "open",
-  "visual": {"type": "steps", "title": "Where search looks", "items": [("Caption", "Keyword in the first line"), ("On-screen text", "Title in the first second"), ("Your voice", "Say the keyword out loud")]}},
- {"line": "Say you run a dental clinic. A caption like Smile Saturday matches nothing. Teeth whitening in Austin matches real searches.",
+  "visual": {"type": "grid", "title": "Check 2: the edit", "items": [("cut", "No dead air", "Every second earns it"), ("check", "Captions on", "For muted viewers"), ("bolt", "Clean sound", "Clear, even levels"), ("play", "Safe framing", "Text clear of buttons"), ("star", "On-brand look", "Your colours & fonts"), ("pen", "Spell-checked", "Names, prices, dates")]}},
+ {"line": "Take a bakery Reel. A wrong price, no captions, a slow start. Each one is a two minute fix, before it costs you.",
   "gesture": "point",
-  "visual": {"type": "compare", "title": "Dental clinic example", "left": ("VAGUE", ["Smile Saturday!", "#smile #happy", "Nothing spoken"]), "right": ("SEARCHABLE", ["Teeth whitening", "Service + city", "Said out loud"])}},
- {"line": "To find keywords, type your service into the search bar. The suggestions are what people actually look for.",
-  "visual": {"type": "checklist", "title": "Find your keywords", "items": [("Type your service", "In TikTok or IG search"), ("Read the suggestions", "Real phrases people use"), ("Pick one per video", "Match it to the topic")]}},
- {"line": "One main keyword per video, a few relevant hashtags, and write for humans, not robots.",
-  "gesture": "open",
-  "visual": {"type": "checklist", "title": "Keep it natural", "items": ["One main keyword", "3 to 5 relevant hashtags", "Captions always on", "Write for people first"]}},
- {"line": "Want posts your customers can find? Check my profile, D M me, or email me, it's in the bio. Budget? We'll talk!",
+  "visual": {"type": "compare", "title": "Bakery Reel: before vs after", "left": ("BEFORE", ["Typo in the price", "No captions", "Hook at 4 seconds"]), "right": ("AFTER", ["Price matches menu", "Captions on", "Hook in second one"])}},
+ {"line": "Last, the post. One clear call to action, a keyword caption, a strong cover, and the right time.",
+  "visual": {"type": "checklist", "title": "Check 3: the post", "items": ["One call to action", "Keyword-rich caption", "Cover frame chosen", "Scheduled at your peak"]}},
+ {"line": "Only then does it go live.",
+  "visual": {"type": "phone", "title": "Checked, then posted"}},
+ {"line": "Want every post checked like this? Check my profile, D M or email me, it's in the bio. Budget? We'll talk!",
   "visual": {"type": "cta"}},
 ]
