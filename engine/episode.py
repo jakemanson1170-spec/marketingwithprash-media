@@ -1,20 +1,19 @@
-# Format: education (Marketing 101). Topic: organic content as a free ad-testing lab. Niche example: skincare brand.
-FORMAT = "education"
-TOPIC = "organic content as a free ad-testing lab"
+# Format: services (process). Topic: what happens in a free strategy call. Niche example: online store.
+FORMAT = "services"
+TOPIC = "what happens in a free strategy call"
 BEATS = [
- {"line": "Stop guessing which ad will work. Your organic posts can test it for free.",
-  "visual": {"type": "title", "tag": "MARKETING 101", "lines": ["Test ads", "for free"], "sub": "Organic posts = your lab"}},
- {"line": "Post a few versions with different hooks. Same product, same offer, only the first seconds change.",
+ {"line": "Thinking about booking a free strategy call with me? Here's exactly what happens on that call.",
+  "visual": {"type": "title", "tag": "MY PROCESS", "lines": ["The free", "strategy call"], "sub": "What actually happens"}},
+ {"line": "First, I listen. Your goals, your customers, and what has worked or flopped so far.",
   "gesture": "open",
-  "visual": {"type": "steps", "title": "How the lab works", "items": [("Post 3 hooks", "Same product, same offer"), ("Wait a few days", "Let the numbers settle"), ("Pick the winner", "Then put money behind it")]}},
- {"line": "Say you sell skincare. Hook one shows the texture, hook two answers a question about dry skin, hook three is a morning routine.",
+  "visual": {"type": "checklist", "title": "Part 1: I listen", "items": [("Your goals", "Sales, leads, bookings?"), ("Your customer", "Who buys, and why"), "What worked so far", "What flopped"]}},
+ {"line": "Then I review your page live: your bio, the first seconds of your videos, your captions, and how you ask for the sale.",
+  "visual": {"type": "steps", "title": "Part 2: page review", "items": [("Bio & profile", "Clear in 3 seconds?"), ("Your hooks", "First seconds of videos"), ("Captions", "Keywords, one CTA"), ("The ask", "How people buy")]}},
+ {"line": "Say you run an online store. We'd compare plain product shots with short videos showing the product in use.",
   "gesture": "point",
-  "visual": {"type": "checklist", "title": "Skincare brand example", "items": [("Hook 1: texture", "Close-up, no talking"), ("Hook 2: dry skin Q&A", "Answer a real question"), ("Hook 3: routine", "Product in daily use")]}},
- {"line": "Don't judge by likes. Look at watch time, saves, shares and clicks. Those show real interest.",
-  "visual": {"type": "compare", "title": "What to measure", "left": ("VANITY", ["Likes", "Follower count", "Nice comments"]), "right": ("SIGNAL", ["Watch time", "Saves and shares", "Profile clicks"])}},
- {"line": "Then run the winner as a paid ad, so your budget goes to a hook people already proved they like.",
-  "gesture": "open",
-  "visual": {"type": "funnel", "title": "From post to ad", "stages": [("Test", "Organic posts, no spend"), ("Pick", "Best watch time and saves"), ("Scale", "Run the winner as an ad")]}},
- {"line": "Want me to test hooks for your brand? Check my profile, D M me, or email me, it's in the bio. Budget? We'll talk!",
+  "visual": {"type": "compare", "title": "Online store: example", "left": ("NOW", ["Plain product shots", "Price in caption", "Posting when free"]), "right": ("PLAN", ["Product in use", "Hook, then offer", "Weekly rhythm"])}},
+ {"line": "You leave with three quick wins you can use today, even if we never work together.",
+  "visual": {"type": "checklist", "title": "You leave with", "items": ["3 quick wins for today", "A content direction", "Honest next steps"]}},
+ {"line": "No pressure, no hard sell. Want one? Check my profile, D M or email me, it's in the bio. Budget? We'll talk!",
   "visual": {"type": "cta"}},
 ]
