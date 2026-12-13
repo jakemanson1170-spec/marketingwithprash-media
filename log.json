@@ -236,7 +236,13 @@
    "format": "ad",
    "niche": "SaaS productivity app",
    "brand": "Tasklume",
-   "video": "videos/2026-12-13_saas_tasklume.mp4"
+   "video": "videos/2026-12-13_saas_tasklume.mp4",
+   "metricool_ids": [
+    465887861,
+    465887865,
+    465887871,
+    465887876
+   ]
   }
  ]
 }
