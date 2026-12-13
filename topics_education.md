@@ -5,7 +5,7 @@
 4. Content pillars: the 4 types of posts every brand needs
 5. Why posting consistently beats going viral once
 6. TikTok & Instagram SEO: keywords in captions, on-screen text, voice
-7. Organic content as a free ad-testing lab (test hooks before paying for ads)
+7. Organic content as a free ad-testing lab (test hooks before paying for ads) (DONE 2026-12-13)
 8. Retargeting explained: why people need to see you 7+ times
 9. UGC ads: why "real people" videos outperform polished ads
 10. One clear call-to-action (why "link in bio" loses sales)
